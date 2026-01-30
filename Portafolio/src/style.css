@@ -1,0 +1,5 @@
+@import 'tailwindcss';
+.btn {
+  font-size: 1.3rem;
+  padding: 1rem 2.5rem;
+}

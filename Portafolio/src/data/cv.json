@@ -1,0 +1,45 @@
+{
+  "sobreMi": {
+    "nombre": "David Gutierrez Gutierrez",
+    "titulo": "Desarrollador Frontend",
+    "descripcion": "Soy desarrollador frontend especializado en Vue.js. Me apasiona crear interfaces modernas, accesibles y eficientes.",
+    "foto": "src/images/f1.jpg"
+  },
+  "proyectos": [
+    {
+      "title": "Portfolio Personal",
+      "description": "Portfolio desarrollado con Vue 3, TypeScript y PrimeVue.",
+      "link": "https://github.com/usuario/portfolio"
+    },
+    {
+      "title": "Gestor de Tareas",
+      "description": "Aplicación CRUD con Vue y API REST.",
+      "link": "https://github.com/usuario/tareas-app"
+    }
+  ],
+  "habilidades": [
+    {
+      "name": "Vue.js",
+      "logo": "src/images/vue.png",
+      "description": "Framework principal para proyectos SPA.",
+      "nivel": "intermedio"
+    },
+    {
+      "name": "TypeScript",
+      "logo": "src/images/typescript.png",
+      "description": "Tipado fuerte para proyectos frontend.",
+      "nivel": "intermedio"
+    }
+  ],
+  "experiencia": [
+    {
+      "empresa": "Empresa Tech",
+      "puesto": "Frontend Developer",
+      "fecha": "2022 - Actualidad",
+      "descripcion": "Desarrollo de aplicaciones web con Vue y PrimeVue."
+    }
+  ],
+  "contacto": {
+    "email": "davidgutierrezgutierrez2004@email.com"
+  }
+}
